@@ -1,1 +1,3 @@
-Welcome to the coursera_gapminder_linearReg wiki!
+Welcome to the Wiki page of this project.
+
+1. You can read how I [Write About My Data](https://github.com/enyangxxx/coursera_gapminder_linearReg/wiki/Write-About-My-Data) here
