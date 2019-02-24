@@ -1,3 +1,4 @@
 Welcome to the Wiki page of this project.
 
 1. You can read how I [Write About My Data](https://github.com/enyangxxx/coursera_gapminder_linearReg/wiki/Write-About-My-Data) here
+2. You can find the [Basic Linear Regression Result](https://github.com/enyangxxx/coursera_gapminder_linearReg/wiki/Basic-Linear-Regression-Description) here
