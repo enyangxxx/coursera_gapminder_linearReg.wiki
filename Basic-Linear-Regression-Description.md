@@ -9,3 +9,6 @@ The depending variable is Internet use rate (IUP), the explanatory variable is I
 ![Scatterplot](https://github.com/enyangxxx/coursera_gapminder_linearReg/blob/master/wikiFiles/scatterplot_IPP_IUR.png)
 
 The scatterplot shows that a linear curve might not be the most capable solution to describe the given data. A polynomial regression might fit better here.
+
+# Others
+The mean of Income per person value, by considering all countries with given values is 8097.816446139661
