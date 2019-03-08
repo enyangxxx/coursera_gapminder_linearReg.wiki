@@ -1,4 +1,4 @@
-# Introduction & Preprocessing
+## Introduction & Preprocessing
 For this week's exercise, I chose 2 explanatory variables (Internet Use Rate & Income per Person) and 1 response variable (Life Expectancy). For the preprocessing part, I put all the relevant variables into a new dataframe called 'df', then conducted the centering of Income per Person & Internet Use Rate values and also put them into 'df'. 
 
 After that, I called ```df[["IPP", "IUR"]].describe()``` to get important values for measures of central tendency and measures of variation.
@@ -7,7 +7,7 @@ After that, I called ```df[["IPP", "IUR"]].describe()``` to get important values
 
 ## Seaborn Regression Plots
 
-# OLS Regression Summary
+## OLS Regression Summary
 
 For the regression model fit, 4 different formulas are set, each of them lead to a different result.
 ```
@@ -19,10 +19,10 @@ reg4 = smf.ols('LE  ~ IUR_c + I(IUR_c**2) + IPP_c',
 ```
 While
 
-# QQ-Plot
+## QQ-Plot
 
-# Standardized residuals for all observations
+## Standardized residuals for all observations
 
-# Leverage plot
+## Leverage plot
 
-# What do these plots reveal about the regression model?
+## What do these plots reveal about the regression model?
