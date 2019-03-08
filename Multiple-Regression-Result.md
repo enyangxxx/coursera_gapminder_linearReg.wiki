@@ -5,6 +5,8 @@ After that, I called ```df[["IPP", "IUR"]].describe()``` to get important values
 
 ![Explanatory variable description](https://github.com/enyangxxx/coursera_gapminder_linearReg/blob/master/wikiFiles/week3/IPP_IUR_describe.png)
 
+## Seaborn Regression Plots
+
 # OLS Regression Summary
 
 For the regression model fit, 4 different formulas are set, each of them lead to a different result.
