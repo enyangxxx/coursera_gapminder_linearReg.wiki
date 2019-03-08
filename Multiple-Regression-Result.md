@@ -1,4 +1,5 @@
 ## Introduction & Preprocessing
+
 For this week's exercise, I chose 2 explanatory variables (Internet Use Rate & Income per Person) and 1 response variable (Life Expectancy). For the preprocessing part, I put all the relevant variables into a new dataframe called 'df', then conducted the centering of Income per Person & Internet Use Rate values and also put them into 'df'. 
 
 After that, I called ```df[["IPP", "IUR"]].describe()``` to get important values for measures of central tendency and measures of variation.
@@ -14,6 +15,12 @@ For the regression plots, I tried 3 different variations. Let's start with the f
 Here we can see a linear plot to describe the association between Internet Use Rate and Life Expectancy, obviously not the best way to describe the given data, because a linear regression in this manner would exceed reasonable limit of life expectancy. Also the existing data shows a curve, which the lineare regression plot does not fit very well, which brings us to the second approach, a polynomial plot with order = 2:
 
 ![Polynomial Regression Plot](https://github.com/enyangxxx/coursera_gapminder_linearReg/blob/master/wikiFiles/week3/regplo_2order.png)
+
+Unlike the linear plot, the polynomial regression plot is describing the data in a better manner by using the quadratic function. For 0 < x < 100, the polynomial plot shows a graph where the slope is descending when x is converging 80 and then the curve falls. That is an arguable aspect whether y should follow the graph of quadratic function and fall again or better converge a certain maximum of y-value. For the later case, we have the last regression plot:
+
+![Log Regression Plot](https://github.com/enyangxxx/coursera_gapminder_linearReg/blob/master/wikiFiles/week3/regplot_logx.png)
+
+The graph here looks very similar to the second plot, but the difference to that is the usage of logarithm function. By resetting the order to 1 again and enabling the log for x, the graph starts with a strong slope, which weakens more and more till the graph converges the maximum of ca. 80. That would mean that the graph will not fall again unlike the graph of quadratic function. In my opinion, this is probably the more realistic plot to describe the association between the two variables.
 
 ## OLS Regression Summary
 
