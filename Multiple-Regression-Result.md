@@ -51,9 +51,11 @@ reg4 = smf.ols('LE  ~ IUR_c + I(IUR_c**2) + IPP_c',
 ```
 ![Polynomial Regression Model fit with two variables](https://github.com/enyangxxx/coursera_gapminder_linearReg/blob/master/wikiFiles/week3/polynomial_fit_two_variables.png)
 
-By comparisons of the 4 summaries, you can see that the R-squared value is greater in polynomial regression model, which confirms my previous assumption in the Seaborn Regression Plot section. If you have a more detailed look on the last model: The coefficients for the explanatory variables are not big values, but the intercept (73,62). As we know that p-value (< 0.05) is likely to be a meaningful addition to the model, all explanatory variables seem to be statistically significant enough to be considered.
+By comparisons of the 4 summaries, you can see that the R-squared value is greater in polynomial regression model than in linear regression models, which confirms my previous assumption in the Seaborn Regression Plot section. The greatest R-squared value is shown in the polynomial regression model with 2 variables (0.653). 
 
-Furthermore, we can see that the coefficient of centered Income per person is 0,0003, which indicates a very small positive association in this model. The 95% confidence interval shows that coefficient value for centered Income per person is most likely ca. 0. The standard deviation/error is also a very small number (8.79e-05). 
+If you have a more detailed look on the last model: The coefficients for the explanatory variables are not big values, but the intercept (73,62). As we know that p-value < 0.05 is likely to be a meaningful addition to the model, all explanatory variables seem to be statistically significant enough to be considered.
+
+Furthermore, we can see that the coefficient of centered Income per person is 0,0003, which indicates a very small positive association in this model. The 95% confidence interval shows that coefficient value for centered Income per person is most likely ca. 0. The standard deviation/error is also a very small number (8.79e-05). It does not mean at all that this variable is useless or even a confounding variable, otherwise the p-value would show value greater than 0,05.
 
 ## QQ-Plot
 
