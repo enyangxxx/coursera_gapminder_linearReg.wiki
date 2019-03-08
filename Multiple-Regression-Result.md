@@ -26,29 +26,29 @@ The graph here looks very similar to the second plot, but the difference to that
 
 For the regression model fit, 4 different formulas are set, each of them lead to a different result. While the first model is based on linear regression for centered Internet Use Rate, the second model includes logarithm of non-centered Internet Use Rate values. The last two models are for polynomial regressions, especially the last model is considering multiple (2) explanatory variables.
 
+### Linear Regression Model fit:
 ```
 reg1 = smf.ols('LE ~ IUR_c', data=df).fit()
 ```
-
 ![Linear Regression Model fit](https://github.com/enyangxxx/coursera_gapminder_linearReg/blob/master/wikiFiles/week3/linear_fit.png)
 
+### Logarithm Regression Model fit:
 ```
 reg2 = smf.ols('LE ~ np.log(IUR)', data=df).fit()
 ```
-
 ![Logarithm Regression Model fit](https://github.com/enyangxxx/coursera_gapminder_linearReg/blob/master/wikiFiles/week3/log_fit.png)
 
+### Polynomial Regression Model fit with 1 variable:
 ```
 reg3 = smf.ols('LE ~ IUR_c + I(IUR_c**2)', data=df).fit()
 ```
-
 ![Polynomial Regression Model fit with One Variable](https://github.com/enyangxxx/coursera_gapminder_linearReg/blob/master/wikiFiles/week3/polynomial_fit_one_variable.png)
 
+### Polynomial Regression Model fit with 2 variables:
 ```
 reg4 = smf.ols('LE  ~ IUR_c + I(IUR_c**2) + IPP_c', 
                data=df).fit()
 ```
-
 ![Polynomial Regression Model fit with two variables](https://github.com/enyangxxx/coursera_gapminder_linearReg/blob/master/wikiFiles/week3/polynomial_fit_two_variables.png)
 
 ## QQ-Plot
