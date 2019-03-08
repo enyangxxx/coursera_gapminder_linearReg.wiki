@@ -7,6 +7,14 @@ After that, I called ```df[["IPP", "IUR"]].describe()``` to get important values
 
 ## Seaborn Regression Plots
 
+For the regression plots, I tried 3 different variations. Let's start with the first one, a simple linear scatterplot (Order = 1 by default):
+
+![Linear Regression Plot](https://github.com/enyangxxx/coursera_gapminder_linearReg/blob/master/wikiFiles/week3/regplot_1order.png)
+
+Here we can see a linear plot to describe the association between Internet Use Rate and Life Expectancy, obviously not the best way to describe the given data, because a linear regression in this manner would exceed reasonable limit of life expectancy. Also the existing data shows a curve, which the lineare regression plot does not fit very well, which brings us to the second approach, a polynomial plot with order = 2:
+
+![Polynomial Regression Plot](https://github.com/enyangxxx/coursera_gapminder_linearReg/blob/master/wikiFiles/week3/regplo_2order.png)
+
 ## OLS Regression Summary
 
 For the regression model fit, 4 different formulas are set, each of them lead to a different result.
