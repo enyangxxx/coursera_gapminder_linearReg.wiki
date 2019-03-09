@@ -76,3 +76,7 @@ This shows us that the level of error within our model needs improvement and the
 ![Leverage Plot](https://github.com/enyangxxx/coursera_gapminder_linearReg/blob/master/wikiFiles/week3/leverage_plot.png)
 
 The most points have a leverage level under 0,03 and a small influence on the estimation. Observation no. 106 has a big influence on the estimation of the predicted value for life expectancy, but is also not an outlier, as it is within 2 standard deviations of the mean. We don't have any observations which are also outliers. The outliers which can be observed, have < 0.025 leverage values, that means although they are outlying observations, they do not have a huge influence on the estimation of the regression model overall. 
+
+## Additional Regression Diagnostic Plots
+![Regression Diagnostic Plots](https://github.com/enyangxxx/coursera_gapminder_linearReg/blob/master/wikiFiles/week3/plot_regress_exog.png)
+
