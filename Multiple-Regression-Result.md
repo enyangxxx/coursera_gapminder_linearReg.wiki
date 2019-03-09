@@ -60,12 +60,19 @@ Furthermore, we can see that the coefficient of centered Income per person is 0,
 ## QQ-Plot
 ![QQ-Plot](https://github.com/enyangxxx/coursera_gapminder_linearReg/blob/master/wikiFiles/week3/qqplot.png)
 
-"As we know that the easiest way to evaluate the residuals is to graph them, we can use a qq-plot to evaluate the assumption that the residuals from our regression model are normally distributed." (Source: Python Lesson 4) In the plot above, we can see the linear regression line in red and also recognize that the residuals of our model are generally follow the red line, but are not perfectly normally distributed. That means that other variables could be considered to improve our model and the observed curvilinearity.
+"As we know that the easiest way to evaluate the residuals is to graph them, we can use a qq-plot to evaluate the assumption that the residuals from our regression model are normally distributed." (Source: Python Lesson 4) In the plot above, we can see the regression line in red and also recognize that the residuals of our model are generally follow the red line, but are not perfectly normally distributed due to obvious deviations. That means that other variables could be considered to improve our model and the observed curvilinearity.
 
 ## Standardized residuals for all observations
 ![Residual Pearson Plot](https://github.com/enyangxxx/coursera_gapminder_linearReg/blob/master/wikiFiles/week3/resid_pearson_plot.png)
 
+In a standard normal distribution, 95% of the observations should be covered by 2 standard deviations of the mean. In the plot above, we can see that the most observations have a standardized residual between 2 und -2, but also 10 absolute values > 2 are existing. We have 1 extrem outlier which has an absolute value > 2.5 . 
+
+"If more than 1% of our observations has standardized residuals with an absolute value greater than 2.5, or more than 5% have an absolute value of greater than or equal to 2, then there is evidence that the level of error within our model is unacceptable." (Source: Python Lesson 5) According to these rules, since we have 165 observations, we can calculate for these rules:
+1 / 165 = 0,6%
+10 / 165 = 6,06%
+This shows us that the level of error within our model needs improvement and the fit can be optimized. 
 
 ## Leverage plot
 ![Leverage Plot](https://github.com/enyangxxx/coursera_gapminder_linearReg/blob/master/wikiFiles/week3/leverage_plot.png)
 
+The most points have a leverage level under 0,03 and a small influence on the estimation. Observation no. 106 has a big influence on the estimation of the predicted value for life expectancy, but is also not an outlier, as it is within 2 standard deviations of the mean. We don't have any observations which are also outliers. The outliers which can be observed, have < 0.025 leverage values, that means although they are outlying observations, they do not have a huge influence on the estimation of the regression model overall. 
