@@ -59,12 +59,13 @@ Furthermore, we can see that the coefficient of centered Income per person is 0,
 
 ## QQ-Plot
 ![QQ-Plot](https://github.com/enyangxxx/coursera_gapminder_linearReg/blob/master/wikiFiles/week3/qqplot.png)
+
 "As we know that the easiest way to evaluate the residuals is to graph them, we can use a qq-plot to evaluate the assumption that the residuals from our regression model are normally distributed." (Source: Python Lesson 4) In the plot above, we can see the linear regression line in red and also recognize that the residuals of our model are generally follow the red line, but are not perfectly normally distributed. That means that other variables could be considered to improve our model and the observed curvilinearity.
 
 ## Standardized residuals for all observations
 ![Residual Pearson Plot](https://github.com/enyangxxx/coursera_gapminder_linearReg/blob/master/wikiFiles/week3/resid_pearson_plot.png)
 
+
 ## Leverage plot
 ![Leverage Plot](https://github.com/enyangxxx/coursera_gapminder_linearReg/blob/master/wikiFiles/week3/leverage_plot.png)
 
-## What do these plots reveal about the regression model?
