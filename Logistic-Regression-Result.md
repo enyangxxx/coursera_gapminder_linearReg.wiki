@@ -23,3 +23,12 @@ This allows me to put the observed values of Life Expectancy into 2 categories: 
 ![Logistic Regression Plot for IPP](https://github.com/enyangxxx/coursera_gapminder_linearReg/blob/master/wikiFiles/week4/regplot_IPP.png)
 
 ![Logistic Regression Plot for IUR](https://github.com/enyangxxx/coursera_gapminder_linearReg/blob/master/wikiFiles/week4/regplot_IUR.png)
+
+![Regression Summary for IPP]
+(https://github.com/enyangxxx/coursera_gapminder_linearReg/blob/master/wikiFiles/week4/summary_IPP.png)
+
+![Logistic Regression Plot for IUR]
+(https://github.com/enyangxxx/coursera_gapminder_linearReg/blob/master/wikiFiles/week4/summary_IUR.png)
+
+![Regression Summary for IUR and IPP]
+(https://github.com/enyangxxx/coursera_gapminder_linearReg/blob/master/wikiFiles/week4/summary_IUR_IPP.png)
