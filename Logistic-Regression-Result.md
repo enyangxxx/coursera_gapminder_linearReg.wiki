@@ -20,11 +20,15 @@ This allows me to put the observed values of Life Expectancy into 2 categories: 
 
 ## Statistical Result
 
+The 2 explanatory variables we investigate are IPP (Income per Person) and IUR (Internet Use Rate). Let's start with IPP.
+
+![Regression Summary for IPP](https://github.com/enyangxxx/coursera_gapminder_linearReg/blob/master/wikiFiles/week4/summary_IPP.png)
+
+
+
 ![Logistic Regression Plot for IPP](https://github.com/enyangxxx/coursera_gapminder_linearReg/blob/master/wikiFiles/week4/regplot_IPP.png)
 
 ![Logistic Regression Plot for IUR](https://github.com/enyangxxx/coursera_gapminder_linearReg/blob/master/wikiFiles/week4/regplot_IUR.png)
-
-![Regression Summary for IPP](https://github.com/enyangxxx/coursera_gapminder_linearReg/blob/master/wikiFiles/week4/summary_IPP.png)
 
 ![Logistic Regression Plot for IUR](https://github.com/enyangxxx/coursera_gapminder_linearReg/blob/master/wikiFiles/week4/summary_IUR.png)
 
