@@ -24,7 +24,7 @@ The 2 explanatory variables we investigate are IPP (Income per Person) and IUR (
 
 ![Regression Summary for IPP](https://github.com/enyangxxx/coursera_gapminder_linearReg/blob/master/wikiFiles/week4/summary_IPP.png)
 
-
+The p-value is 0,000 which means that it is likely to be a meaningful addition to the model. But the odd ratio, which we can find beneath the summary, is 1,00 which reveals that it is statistically insignificant, especially the confidence intervals, which are both 1,00, support that statement as well.
 
 ![Logistic Regression Plot for IPP](https://github.com/enyangxxx/coursera_gapminder_linearReg/blob/master/wikiFiles/week4/regplot_IPP.png)
 
