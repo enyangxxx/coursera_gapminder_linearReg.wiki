@@ -19,3 +19,7 @@ df = binning(df, df['LE'], [0, 70, 100], 'BinnedLE', ['0-70','70-100'], True)
 This allows me to put the observed values of Life Expectancy into 2 categories: '0-70' and '70-100', the selection of threshold 70 is based on a personal decision without any further meanings. 
 
 ## Statistical Result
+
+![Logistic Regression Plot for IPP](https://github.com/enyangxxx/coursera_gapminder_linearReg/blob/master/wikiFiles/week4/regplot_IPP.png)
+
+![Logistic Regression Plot for IUR](https://github.com/enyangxxx/coursera_gapminder_linearReg/blob/master/wikiFiles/week4/regplot_IUR.png)
