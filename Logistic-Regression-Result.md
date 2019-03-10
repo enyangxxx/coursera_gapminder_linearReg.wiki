@@ -3,7 +3,7 @@
 For this week's exercise and topic (Logistic Regression), I decided to keep using the Gapminder dataset and the previously selected explanatory variables (Income per Person & Internet Use Rate) and response variable (Life Expectancy).
 
 As the sense of Logistic Regression is to have categorical response variables, it was required to conduct binning / discretization before executing the statistical analysis. Therefore I defined a function called "binning", which looks like this:
-´´´
+```
 def binning(oldDF, dataSeries, binList, newColName, labelList, deleteOldColumn):
     columnForBins = pandas.cut(x = dataSeries, bins = binList, labels = labelList).to_frame()
     columnForBins.columns = [newColName]
@@ -11,11 +11,11 @@ def binning(oldDF, dataSeries, binList, newColName, labelList, deleteOldColumn):
     if deleteOldColumn is True:
         df_new = df_new.drop(dataSeries.name,axis=1)
     return df_new
-´´´
+```
 Then I called the function during data preprocessing:
 ```
 df = binning(df, df['LE'], [0, 70, 100], 'BinnedLE', ['0-70','70-100'], True)
 ```
-
+This allows me to put the observed values of Life Expectancy into 2 categories: '0-70' and '70-100', the selection of threshold 70 is based on a personal decision without any further meanings. 
 
 ## Statistical Result
