@@ -28,6 +28,8 @@ The p-value is 0,000 which means that it is likely to be a meaningful addition t
 
 ![Logistic Regression Plot for IPP](https://github.com/enyangxxx/coursera_gapminder_linearReg/blob/master/wikiFiles/week4/regplot_IPP.png)
 
+The plot above shows the distribution of observed data. The Y-axis shows the BinnedLE, where 0 stands for '0-70' and 1 stands for '70-100', depending on the IPP values on the X-axis. The distribution reveals that generally, small IPP values lead to smaller LE more likely, but the range of values from the observed data for the bin '70-100' are covering the range of value between 0-10000 for IPP as well. This makes it very hard to say that smaller LE is associated to small IPP values.
+
 ![Regression Summary for IUR](https://github.com/enyangxxx/coursera_gapminder_linearReg/blob/master/wikiFiles/week4/summary_IUR.png)
 
 ![Logistic Regression Plot for IUR](https://github.com/enyangxxx/coursera_gapminder_linearReg/blob/master/wikiFiles/week4/regplot_IUR.png)
