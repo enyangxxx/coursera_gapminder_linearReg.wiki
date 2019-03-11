@@ -32,6 +32,10 @@ The plot above shows the distribution of observed data. The Y-axis shows the Bin
 
 ![Regression Summary for IUR](https://github.com/enyangxxx/coursera_gapminder_linearReg/blob/master/wikiFiles/week4/summary_IUR.png)
 
+The p-value for IUR is 0,000 which means that it is likely to be a meaningful addition to the model. But the odd ratio, which we can find beneath the summary, is 1,13 which reveals that it is statistically more likely significant than IPP. The 95% confidence intervals, which are 1,09 (lower CI) and 1,18 (upper CI), support that statement as well.
+
 ![Logistic Regression Plot for IUR](https://github.com/enyangxxx/coursera_gapminder_linearReg/blob/master/wikiFiles/week4/regplot_IUR.png)
+
+The plot above shows the distribution of observed data. Once again, the Y-axis shows the BinnedLE, where 0 stands for '0-70' and 1 stands for '70-100', depending on the IUR values on the X-axis. The distribution reveals that generally, small IUR values lead to smaller LE more likely, but the range of values from the observed data for the bin '70-100' are covering the range of value between 0-40 for IUR as well. This makes it very hard to say that smaller LE is associated to small IUR values.
 
 ![Regression Summary for IUR and IPP](https://github.com/enyangxxx/coursera_gapminder_linearReg/blob/master/wikiFiles/week4/summary_IUR_IPP.png)
